@@ -23,8 +23,13 @@ QAG Kinetics Lab (https://qag-kinetics-lab.vercel.app/).
 - **Ingestion:** `ingest_sparc.py` v1.0.0, 2026-10-18 (Sir-Ripley/QAGKinetics `code/`).
 - **Fits:** `sweep_v3.py`, 2026-10-18 — per-galaxy least squares on
   v²(r) = Υ★(v_disk²+v_bulge²) + v_gas² + v_∞²(1−e^(−r/r_aff)), Υ★ = 0.5 fixed.
-- **Results:** QAG reduced χ² 5.55 (median 1.42) vs MOND 56.55 vs Newton 616.74;
-  QAG wins 167/175 vs MOND, 170/175 vs Newton; ΔBIC = 172,054.
+- **Results:** QAG reduced χ² 5.549148 (median 1.42) vs MOND 56.553877 vs Newton 616.741738;
+  head-to-head wins on raw χ²: 169/175 vs MOND, 173/175 vs Newton (reduced-χ² convention:
+  167/170 and 170/175 — the conventions are labeled wherever counts appear); ΔBIC = 172,054.
+- **Replication:** `replication.json` serves the Replication Lab layer (2026-11-06):
+  exact Phase-0 reproduction, the equal-freedom NFW comparison (QAG wins total χ²,
+  NFW wins the median galaxy), held-out fitting PASS, the zero-parameter blind test
+  FAIL, and the derivation hunt's PARTIAL verdict. Failures are served with the wins.
 - **Flags:** `low_dof` = only 4 data points (D512-2, NGC6789, UGC00634, UGC07232);
   `pinned` = r_aff hit the 60 kpc boundary (rising outer curves).
 
